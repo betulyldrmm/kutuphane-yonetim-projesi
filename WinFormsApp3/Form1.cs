@@ -9,6 +9,9 @@ using Microsoft.EntityFrameworkCore;
 
 namespace WinFormsApp3
 {
+    // Designer’in ilk tip olarak Form1’i gormesi icin bos parcali tanim
+    public partial class Form1 { }
+
     public enum Role
     {
         Student,
